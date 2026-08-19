@@ -1,0 +1,14 @@
+{
+  "__AMBIENTE": "Este archivo NO admite comentarios // porque el navegador lo lee con JSON.parse. apiUrl es la URL activa. Para el backend local, copiar apiUrl_LOCAL a apiUrl.",
+
+  "env": "anin",
+
+  "apiUrl_LOCAL": "https://localhost:7182/",
+  "apiUrl": "http://192.168.40.72:9004/",
+
+  "__secEjec": "Unidad ejecutora en SIGA (SEC_EJEC). La copia local es SIGA_1750.",
+  "secEjec": 1750,
+
+  "profile": [],
+  "MAX_SIZE_UPLOAD": 1073741824
+}
